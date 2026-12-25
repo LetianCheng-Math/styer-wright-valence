@@ -1,0 +1,264 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,xcolor}
+\usepackage[left=23mm,right=23mm,top=24mm,bottom=24mm]{geometry}
+\definecolor{ink}{HTML}{172D42}
+\definecolor{accent}{HTML}{00695D}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent,hypertexnames=false]{hyperref}
+\hypersetup{pdftitle={Infinite valence for sums of two convex maps},pdfauthor={Letian Cheng}}
+\linespread{1.035}\pagestyle{empty}\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.3pt plus 1pt minus 1pt}
+\widowpenalty=8000\clubpenalty=8000
+\setlength{\emergencystretch}{12pt}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{12pt}{6pt}{\sffamily\bfseries\color{accent}\Large}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{8pt}{3pt}{\sffamily\bfseries\color{accent}\large}}
+\makeatother
+\newtheorem{theorem}{Theorem}
+\newcommand{\D}{\mathbb D}
+\newcommand{\K}{\mathcal K}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\cc}[1]{#1^{\ast}}
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{21}{24}\selectfont
+Infinite valence for sums of two convex maps\par}
+\vspace{6pt}
+{\sffamily\bfseries Letian Cheng}\hfill
+{\sffamily\small\href{https://orcid.org/0009-0000-6761-4654}{ORCID 0009-0000-6761-4654}}\par
+\vspace{6pt}
+\textbf{Abstract.}
+Two normalized conformal maps of the disk onto bounded convex domains
+can have a sum that takes one value infinitely often on a radius.
+This answers a question of Styer and Wright.
+For every fixed positive pair of weights the same phenomenon occurs
+in every class of convex functions of order below $1/2$, whereas at
+order $1/2$ all such averages are univalent.
+
+\section{The question}
+Write $\D=\{z:|z|<1\}$. A convex map is a univalent holomorphic
+function on $\D$ with convex image. We normalize all maps by
+$f(0)=0$ and $f'(0)=1$. Their averages have the same normalization.
+
+Styer and Wright \cite{sw} found two convex maps whose sum takes some
+value at least three times. Could a sum have infinite valence?
+Campbell \cite[p.~477]{camp} records their conjecture, and Goodman
+\cite[p.~173]{good} quotes their suggestion. We obtain infinitely many
+distinct preimages of a \emph{single} value.
+
+\begin{theorem}\label{main}
+There is a convex map $f\in C^2(\overline{\D})$ such that, with
+$\cc f(z)=\overline{f(\bar z)}$, the function $(f+\cc f)/2$ takes
+the value $\re f(1)$ infinitely often on $(0,1)$.
+\end{theorem}
+
+For $0\le\alpha<1$, let $\K(\alpha)$ consist of normalized locally
+univalent maps satisfying the convexity condition of order $\alpha$,
+\[
+  \re\left(1+z\frac{f''(z)}{f'(z)}\right)>\alpha \qquad(z\in\D).
+\]
+The classical analytic criterion for convexity identifies $\K(0)$
+with the convex maps.
+
+\begin{theorem}\label{weighted}
+Fix $0<\lambda<1$. If $0\le\alpha<1/2$, there are
+$f,g\in\K(\alpha)\cap C^2(\overline{\D})$ such that
+$\lambda f+(1-\lambda)g$ takes a single value infinitely often in $\D$.
+If $1/2\le\alpha<1$, every such average of maps in $\K(\alpha)$
+is univalent.
+\end{theorem}
+
+The positive assertion is classical \cite[pp.~479--480]{camp}.
+The construction below starts with two maps whose average is constant
+to second order at $1$. A small oscillating term then makes the
+average return to its boundary value.
+
+In Theorem~\ref{main} one can locate the repetitions explicitly. Put
+$x_j=\exp(-\pi/2-j\pi)$. The example in Section~2 has a preimage
+of $\re f(1)$ in every interval
+\[
+             (1-x_j,1-x_{j+1})\qquad (j\ge24).
+\]
+Section~3 adjusts the moduli of the two boundary derivatives for
+unequal weights. The preimages then lie in small complex neighborhoods
+of a sequence on the radius.
+
+\newpage
+\section{An explicit example on a radius}
+
+For $\re u>1/2$ put $a(u)=1-1/u$. Then $|a(u)|<1$, so every
+power of $1-a(u)z$ below is holomorphic near $\overline{\D}$, with
+the branch equal to $1$ at zero. Take
+\[
+  u=\tfrac47(1+i\sqrt3),\qquad v=4(1-i\sqrt3),\qquad
+  a=a(u),\quad b=a(v).
+\]
+Define $F(0)=0$ and
+\[
+  F'(z)=(1-az)^{-7/4}(1-bz)^{-1/4}.
+\]
+The real part of
+\[
+  1+z\frac{F''}{F'}=
+   \frac78\,\frac{1+az}{1-az}+\frac18\,\frac{1+bz}{1-bz}
+\]
+has a positive minimum on $\overline{\D}$. Moreover,
+\[
+  \arg F'(1)=\frac74\frac{\pi}{3}-\frac14\frac{\pi}{3}
+             =\frac{\pi}{2},\qquad
+  \frac{F''(1)}{F'(1)}=\frac{7u+v}{4}-2=0 .
+\]
+Thus the first two derivatives of $\re F(r)$ at $r=1$ vanish.
+
+\subsection{The perturbation}
+Use the principal logarithm and set
+\[
+  h(z)=z^2(1-z)^{5/2}\sin\bigl(\log(1-z)\bigr).
+\]
+Both $h(0)$ and $h'(0)$ vanish. Since $|\arg(1-z)|<\pi/2$,
+the sine and cosine in the differentiation formulas are bounded.
+Hence $h^{(k)}(z)=O(|1-z|^{5/2-k})$ for $0\le k\le2$ near $1$.
+In particular $h\in C^2(\overline{\D})$, with $h(1)=0$.
+
+Take $f=F+\eps h$, $\eps=10^{-7}$. Since $|a|^2=|b|^2=57/64<(19/20)^2$,
+we have $1/4<|F'|<400$, $|F''/F'|<40$ and
+$\re(1+zF''/F')>1/40$ on $\overline{\D}$.
+For $q(x)=x^{5/2}\sin(\log x)$, $x=1-z$, differentiating gives
+$|q|<18$, $|q'|,|q''|<30$ using $|\sin|,|\cos|<3$ in the strip.
+Thus $|h'|,|h''|<200$, $|f'|>1/8$, and
+\[
+ \left|\frac{f''}{f'}-\frac{F''}{F'}\right|
+   \le 8\eps(200+40\cdot200)<1/40.
+\]
+Hence $f$ and its reflection are convex.
+
+\subsection{Repeated values}
+Along the radius $r=1-x$, $0<x<1$, Taylor's formula gives
+\[
+  \re f(1-x)-\re f(1)=
+       \eps(1-x)^2 x^{5/2}\sin(\log x)+O(x^3).
+\]
+Indeed $|(F''/F')'|\le800$, so $|F'''|\le400(40^2+800)$ and the
+remainder is at most $160000x^3$. For $j\ge24$,
+$\sqrt{x_j}<e^{-36}<(2/5)^{36}<\eps/(4\cdot160000)$.
+Since $(1-x_j)^2>1/4$, the signs alternate. Between successive points
+lies a zero, and on the radius $(f+\cc f)/2=\re f$.
+This proves Theorem~\ref{main}.\hfill$\square$
+
+\newpage
+\section{Prescribing the weight}
+
+Fix $0\le\alpha<1/2$ and write $m=2(1-\alpha)>1$.
+To cancel the first derivative for unequal weights, we need to vary
+its magnitude while keeping its argument and the second derivative
+fixed. For $\pi/(2m)<\theta<\pi/2$, put
+\[
+  t=\frac12+\frac{\pi}{4m\theta},\qquad
+  u=\frac{1+i\tan\theta}{2t},\qquad
+  v=\frac{1-i\tan\theta}{2(1-t)}.
+\]
+Here $1/2<t<1$, so $\re u,\re v>1/2$ and $tu+(1-t)v=1$.
+As before, set $a=a(u)$, $b=a(v)$ and define
+\[
+ F_\theta(0)=0,\qquad
+ F_\theta'(z)=(1-az)^{-mt}(1-bz)^{-m(1-t)}.
+\]
+The identity
+\[
+  1+z\frac{F_\theta''}{F_\theta'}
+  =\alpha+(1-\alpha)\left(t\frac{1+az}{1-az}
+               +(1-t)\frac{1+bz}{1-bz}\right)
+\]
+gives a strict margin above $\alpha$ in real part on $\overline{\D}$.
+At the boundary point $1$, logarithmic differentiation gives
+\[
+  \frac{F_\theta''(1)}{F_\theta'(1)}
+      =m\bigl(tu+(1-t)v-1\bigr)=0 .
+\]
+Since $\arg u=\theta$ and $\arg v=-\theta$, we have
+$\arg F_\theta'(1)=m(2t-1)\theta=\pi/2$.
+Writing $F_\theta'(1)=iM(\theta)$ gives
+\[
+ M(\theta)=
+ \left(\frac{\sec\theta}{2t^t(1-t)^{1-t}}\right)^m .
+\]
+This continuous function tends to infinity as $\theta\uparrow\pi/2$.
+Its range therefore contains a full ray. Choose $\theta,\phi$ with
+$\lambda M(\theta)=(1-\lambda)M(\phi)$ by taking the common value
+sufficiently large.
+
+Let $f=F_\theta+\eps h$ and $g=(F_\phi)^*$, where $h$ is as in
+Section~2. Choose $\eps>0$ afresh. Since $|F_\theta'|$ has a positive minimum
+on $\overline{\D}$, the quotient $f''/f'$ converges uniformly to
+$F_\theta''/F_\theta'$ there as $\eps\to0$. The strict margin gives
+$f,g\in\K(\alpha)$ for small fixed $\eps$.
+
+For $A=\lambda f+(1-\lambda)g$, cancellation
+of both derivatives in the unperturbed average gives
+\[
+ A(1-x)-A(1)=\lambda\eps(1-x)^2x^{5/2}\sin(\log x)+O(|x|^3).
+\]
+Now put $x=\exp(-j\pi+w)$, $|w|\le1/4$. For large $j$, these disks
+in the $w$-plane map under $w\mapsto1-x$ into disjoint subsets
+of $\D$, since $|x|<2\cos(\arg x)$ and the radial ranges of $|x|$
+are disjoint. On each disk $\log x=-j\pi+w$.
+Dividing by $(-1)^j\lambda\eps(1-x)^2x^{5/2}$
+gives $\sin w+O(e^{-j\pi/2})$ uniformly.
+By Rouch\'e's theorem there is one zero in each disk for large $j$.
+This proves the first assertion of Theorem~\ref{weighted}.
+
+\newpage
+\section{The endpoint}
+
+For completeness we give the standard argument for the positive
+assertion. Suppose $f\in\K(\alpha)$, $1/2\le\alpha<1$.
+The function
+\[
+ p(z)=\frac{1+zf''(z)/f'(z)-\alpha}{1-\alpha}
+\]
+has positive real part and $p(0)=1$. The Herglotz representation
+provides a probability measure $\mu$ on the unit circle with
+\[
+ p(z)=\int_{|\zeta|=1}\frac{1+\zeta z}{1-\zeta z}\,d\mu(\zeta).
+\]
+Subtracting $1$, dividing by $z$ and integrating from zero yields
+\[
+ \log f'(z)=-2(1-\alpha)\int_{|\zeta|=1}
+                     \log(1-\zeta z)\,d\mu(\zeta),
+\]
+where both logarithms vanish at zero. For fixed $z\in\D$ the
+arguments of $1-\zeta z$ lie in a compact subinterval of
+$(-\pi/2,\pi/2)$. Since $2(1-\alpha)\le1$, we obtain $\re f'(z)>0$.
+
+Consequently $A=\lambda f+(1-\lambda)g$ also satisfies $\re A'>0$
+whenever $f,g\in\K(\alpha)$. For distinct $z,w\in\D$,
+\[
+ \re\frac{A(z)-A(w)}{z-w}
+    =\int_0^1 \re A'\bigl(w+s(z-w)\bigr)\,ds>0 .
+\]
+This proves the remaining assertion of Theorem~\ref{weighted}.\hfill$\square$
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{4pt}
+\bibitem{camp}
+D.~M. Campbell,
+\href{https://doi.org/10.1216/RMJ-1975-5-4-475}{A survey of properties of the convex combination of univalent functions},
+\emph{Rocky Mountain J. Math.} \textbf{5} (1975), 475--492.
+\bibitem{good}
+A.~W. Goodman,
+\href{https://doi.org/10.1155/S016117127900017X}{An invitation to the study of univalent and multivalent functions},
+\emph{Internat. J. Math. Math. Sci.} \textbf{2} (1979), 163--186.
+\bibitem{sw}
+D. Styer and D. Wright,
+\href{https://doi.org/10.1090/S0002-9939-1973-0313495-2}{On the valence of the sum of two convex functions},
+\emph{Proc. Amer. Math. Soc.} \textbf{37} (1973), 511--516.
+\end{thebibliography}
+\endgroup
+\vfill
+{\small\color{ink}\textbf{Research note.}
+AI tools assisted with the construction, proof, literature search
+and writing. This draft has not been independently refereed.}
+\end{document}
